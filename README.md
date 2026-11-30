@@ -91,7 +91,66 @@ Overall, the homepage provides a clear introduction to the website and connects 
 One limitation is that the notification feature is currently a placeholder rather than a fully functional notification system. In the future, it could be improved by connecting it to actual order updates.
 
 
-#member2(아리운바타르 아리운볼)
+#member2(아리운바타르 아리운볼)- menu developer 
+1. Website Planning and Requirements Analysis
+
+The menu section lets visitors quickly see what food and drinks are available, read about each item, and start an order. It is inspired by Coupang Eats. The target users are university students and busy workers who often browse on a phone and want clear prices and descriptions.
+
+Functional requirements from the assignment:
+
+At least 5 items, each with name, price, description, image and link.
+Show/hide description on click.
+Hover effects on buttons and links.
+Responsive, mobile-friendly layout.
+Anchor link from the navigation to #menu.
+One additional feature: [add to cart / search and filter].
+
+2. HTML Structure and Content Design
+
+The menu uses semantic HTML5: a <section id="menu"> with an <h2> heading, and one <article> for each item, because each card is self-contained content. Each card contains an <img> with descriptive alt text, an <h3> item name, the price, a <button> to show details, a hidden description, and an order link. The navigation <nav> links to the section with href="#menu". Using the same structure for every item keeps the code consistent and easy to style and script. For accessibility, I used real buttons (keyboard friendly), meaningful alt text, a logical heading order and readable colour contrast.
+
+3. CSS Design and User Interface Development
+
+The cards use CSS Grid: grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)), so the columns adjust automatically from desktop to mobile. A media query makes the layout one column on small screens, and images use max-width: 100% and object-fit: cover. For typography I used [font], with bold item names and the price in the accent colour [colour]. Padding, gaps, rounded corners and a soft shadow separate the cards. Buttons and links change colour on hover, and cards [lift slightly] with a smooth transition, which shows users what is clickable.
+
+4. JavaScript Functionality and Interactivity
+
+Each card's button has a click event listener that toggles the description and changes the button text between "Show details" and "Hide details". This updates the DOM without reloading the page.
+
+js
+document.querySelectorAll('.toggle-desc').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const desc = btn.nextElementSibling;
+    desc.hidden = !desc.hidden;
+    btn.textContent = desc.hidden ? 'Show details' : 'Hide details';
+  });
+});
+
+For the additional feature, [describe in 2 to 3 sentences: for add to cart, clicking Order adds the item to a cart array and updates the count and total in the DOM; for search, an input event hides cards that do not match the typed text]. I used plain JavaScript, as the assignment requires, and kept all code in script.js.
+
+5. Testing, Evaluation and Reflection
+5.1 Testing
+Test	Expected result	Result
+Click "Menu" in navigation	Scrolls to menu section	[Pass]
+Count items	At least 5, with all details	[Pass]
+Click Show details twice	Description shows, then hides	[Pass]
+Hover buttons and links	Visual change	[Pass]
+[Add to cart / search]	[Expected behaviour]	[Pass]
+Mobile width	Cards in one column	[Pass]
+
+Insert screenshots: desktop, mobile, description open, hover, extra feature.
+
+5.2 Evaluation and limitations
+
+The menu is easy to scan and the interactions are simple. Its limits are that the menu data is written directly in the HTML and that there is no backend, so orders are only simulated.
+
+5.3 Future improvements
+
+Store menu items in a JavaScript array or JSON file, add category tabs, and keep the cart saved with localStorage.
+
+5.4 Personal reflection
+
+Working on the menu section helped me understand how HTML, CSS and JavaScript fit together. I used CSS Grid for a layout that adapts to any screen, and I learned how to use event listeners to show and hide descriptions without reloading the page. The hardest part was keeping all cards the same size on small screens, which I fixed with minmax() and object-fit: cover. I also learned to test after every change, because small mistakes such as a wrong class name or file path can break a feature.
 
 #member3(표먓되)
 
