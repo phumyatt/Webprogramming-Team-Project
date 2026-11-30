@@ -93,6 +93,7 @@ One limitation is that the notification feature is currently a placeholder rathe
 
 #member2(아리운바타르 아리운볼)- menu developer 
 1. Website Planning and Requirements Analysis
+2. 
 The menu section lets visitors quickly see what food and drinks are available, read about each item, and start an order. It is inspired by Coupang Eats. The target users are university students and busy workers who often browse on a phone and want clear prices and descriptions.
 
 Functional requirements from the assignment:
@@ -106,7 +107,7 @@ One additional feature: [add to cart / search and filter].
 
 2. HTML STRUCTURE AND CONTENT DESIGN
 
-The menu uses semantic HTML5: a <section id="menu"> with an <h2> heading, and one <article> for each item, because each card is self-contained content. Each card contains an <img> with descriptive alt text, an <h3> item name, the price, a <button> to show details, a hidden description, and an order link. The navigation <nav> links to the section with href="#menu". Using the same structure for every item keeps the code consistent and easy to style and script. For accessibility, I used real buttons (keyboard friendly), meaningful alt text, a logical heading order and readable colour contrast.
+The menu uses semanticHTML5: a <section id="menu"> with an <h2> heading, and one <article> for each item, because each card is self-contained content. Each card contains an <img> with descriptive alt text, an <h3> item name, the price, a <button> to show details, a hidden description, and an order link. The navigation <nav> links to the section with href="#menu". Using the same structure for every item keeps the code consistent and easy to style and script. For accessibility, I used real buttons (keyboard friendly), meaningful alt text, a logical heading order and readable colour contrast.
 
 3. CSS DESIGN AND USER INTERFACE DEVELOPMENT
 
