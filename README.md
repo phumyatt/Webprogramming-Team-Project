@@ -47,7 +47,7 @@ I used semantic HTML elements to organize the homepage and make its structure ea
 The main HTML elements I used include:
 
 - `<header>` – Contains the website logo and main navigation menu.
-- `<nav>` – Provides navigation links to Home, Cart, Order, My Account, and Contact.
+- `<nav>` – Provides navigation links to Home,Menu, Cart, Order, My Account, and Contact.
 - `<main>` – Contains the main content of the website.
 - `<section>` – Organizes the homepage into the hero section and feature section.
 - `<article>` – Separates the three main service features.
@@ -97,7 +97,7 @@ During development, I focused on checking the homepage layout, navigation, and r
 The main areas that should be checked include:
 
 1. Navigation: Clicking Home, Cart, Order, My Account, Contact, and the homepage menu buttons should display the correct section.
-2. Homepage Buttons: Both Order Now and View Menu should direct users to the menu section.
+2. Homepage Buttons: Both Order Now button from Home and Menu from navigation bar should direct users to the menu section.
 3. Responsive Layout: The homepage should adjust its layout when viewed on desktop, tablet, and mobile screens.
 4. Visual Elements: The background image, food image, icons, and buttons should display correctly.
 5. Dynamic Footer: The date and time should update automatically every second.
