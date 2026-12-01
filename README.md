@@ -30,13 +30,13 @@ I used semantic HTML elements to organize the homepage and make its structure ea
 The main HTML elements I used include:
 
 - `<header>` – Contains the website logo and main navigation menu.
-- `<nav>` – Provides navigation links to Home, Cart, Order, My Account, and Contact.
+- `<nav>` – Provides navigation links to Home, Menu, Cart, Order, My Account, and Contact, as well as the Notifications icon.
 - `<main>` – Contains the main content of the website.
 - `<section>` – Organizes the homepage into the hero section and feature section.
 - `<article>` – Separates the three main service features.
 - `<footer>` – Displays the website copyright information and current date and time.
 
-The homepage itself consists of two main parts. The first is the hero section, which introduces the online food ordering service with the heading "Order Your Favorite Thai Food Online", a short description, and two navigation buttons.
+The homepage itself consists of two main parts. The first is the hero section, which introduces the online food ordering service with the heading "Order Your Favorite Thai Food Online", a short description, and a single Order Now button that directs users to the Menu section. The Menu link in the navigation bar provides direct access from other pages, so a separate View Menu button is no longer needed.
 
 The second part is the feature section, which highlights three main advantages of the service: Fast Delivery, Fresh Ingredients, and Authentic Recipes.
 
@@ -49,7 +49,7 @@ For the visual design, I chose a dark background with orange highlights to creat
 The main CSS techniques I used include:
 
 - CSS Grid: Used to arrange the hero section into two columns, with the text on the left and the food image on the right.
-- Flexbox: Used to align the navigation menu, homepage buttons, and feature items.
+- Flexbox: Used to align the navigation menu, homepage action button, and feature items.
 - Responsive Typography: Used the `clamp()` function to adjust heading and paragraph sizes depending on the screen width.
 - Background Images: Added a background image to create visual depth.
 - Hover Effects: Added transitions to buttons to make interactions feel more responsive.
@@ -80,7 +80,7 @@ During development, I focused on checking the homepage layout, navigation, and r
 The main areas that should be checked include:
 
 1. Navigation: Clicking Home, Menu, Cart, Order, My Account, and Contact should display the correct section.
-2. Homepage Buttons: Both Order Now and View Menu should direct users to the menu section.
+2. Homepage Buttons: The Order Now button should direct users to the menu section. The homepage should display only this primary button, and the Menu navigation link should provide direct access to the menu from other sections.
 3. Responsive Layout: The homepage should adjust its layout when viewed on desktop, tablet, and mobile screens.
 4. Visual Elements: The background image, food image, icons, and buttons should display correctly.
 5. Dynamic Footer: The date and time should update automatically every second.
