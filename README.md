@@ -93,8 +93,7 @@ One limitation is that the notification feature is currently a placeholder rathe
 
 #member2(아리운바타르 아리운볼)- menu developer 
 1. Website Planning and Requirements Analysis
-2. 
-The menu section lets visitors quickly see what food and drinks are available, read about each item, and start an order. It is inspired by Coupang Eats. The target users are university students and busy workers who often browse on a phone and want clear prices and descriptions.
+2. The menu section lets visitors quickly see what food and drinks are available, read about each item, and start an order. It is inspired by Coupang Eats. The target users are university students and busy workers who often browse on a phone and want clear prices and descriptions.
 
 Functional requirements from the assignment:
 
