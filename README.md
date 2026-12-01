@@ -17,7 +17,7 @@ The website provides a convenient way to browse Thai food, manage a cart and com
 
 ```text
 Home
-├── Menu (Order Now / View Menu)
+├── Menu (Order Now / navigation Menu)
 │   └── Cart → Checkout → Order Confirmation → Previous Orders → Cart
 ├── Cart
 ├── Order
@@ -47,13 +47,13 @@ I used semantic HTML elements to organize the homepage and make its structure ea
 The main HTML elements I used include:
 
 - `<header>` – Contains the website logo and main navigation menu.
-- `<nav>` – Provides navigation links to Home,Menu, Cart, Order, My Account, and Contact.
+- `<nav>` – Provides navigation links to Home, Menu, Cart, Order, My Account, and Contact.
 - `<main>` – Contains the main content of the website.
 - `<section>` – Organizes the homepage into the hero section and feature section.
 - `<article>` – Separates the three main service features.
 - `<footer>` – Displays the website copyright information and current date and time.
 
-The homepage itself consists of two main parts. The first is the hero section, which introduces the online food ordering service with the heading "Order Your Favorite Thai Food Online", a short description, and two navigation buttons.
+The homepage itself consists of two main parts. The first is the hero section, which introduces the online food ordering service with the heading "Order Your Favorite Thai Food Online", a short description, and one Order Now button linking to the Menu section. A separate Menu link is available in the navigation bar.
 
 The second part is the feature section, which highlights three main advantages of the service: Fast Delivery, Fresh Ingredients, and Authentic Recipes.
 
@@ -66,7 +66,7 @@ For the visual design, I chose a dark background with orange highlights to creat
 The main CSS techniques I used include:
 
 - CSS Grid: Used to arrange the hero section into two columns, with the text on the left and the food image on the right.
-- Flexbox: Used to align the navigation menu, homepage buttons, and feature items.
+- Flexbox: Used to align the navigation menu, homepage action button, and feature items.
 - Responsive Typography: Used the `clamp()` function to adjust heading and paragraph sizes depending on the screen width.
 - Background Images: Added a background image to create visual depth.
 - Hover Effects: Added transitions to buttons to make interactions feel more responsive.
@@ -96,8 +96,8 @@ During development, I focused on checking the homepage layout, navigation, and r
 
 The main areas that should be checked include:
 
-1. Navigation: Clicking Home, Cart, Order, My Account, Contact, and the homepage menu buttons should display the correct section.
-2. Homepage Buttons: Both Order Now button from Home and Menu from navigation bar should direct users to the menu section.
+1. Navigation: Clicking Home, Menu, Cart, Order, My Account, Contact, and Order Now should display the correct section.
+2. Homepage Buttons: The Order Now button on Home and the Menu link in the navigation bar should direct users to the menu section.
 3. Responsive Layout: The homepage should adjust its layout when viewed on desktop, tablet, and mobile screens.
 4. Visual Elements: The background image, food image, icons, and buttons should display correctly.
 5. Dynamic Footer: The date and time should update automatically every second.
@@ -107,7 +107,14 @@ Overall, the homepage provides a clear introduction to the website and connects 
 
 One limitation is that the notification feature is currently a placeholder rather than a fully functional notification system. In the future, it could be improved by connecting it to actual order updates.
 
-**Evidence to attach:** homepage desktop/mobile, navigation and footer. The original report lists checks rather than confirmed results.
+#### Screenshot Evidence
+
+![Figure 1: Homepage with Order Now and the updated navigation bar.](screenshots/homepage.jpg)
+
+*Figure 1. Homepage with Order Now and the updated navigation bar.*
+
+**Evidence limitation:** Mobile layout and footer screenshots were not supplied. Screenshots document visible interface states, not every functional test.
+
 
 ---
 
@@ -119,7 +126,7 @@ Inspired by Coupang Eats, the menu helps visitors quickly browse available food,
 
 ### 2. HTML Structure and Content Design
 
-The menu uses `<section id="menu">`, an `<h2>` heading and one `<article>` per dish. Each card contains an image with meaningful alt text, an `<h3>` name, price, details button, hidden description and Add to Cart button. The homepage buttons link to `#menu`. Consistent card structure, real keyboard-accessible buttons, logical headings, readable contrast and a labelled search input improve accessibility and maintainability.
+The menu uses `<section id="menu">`, an `<h2>` heading and one `<article>` per dish. Each card contains an image with meaningful alt text, an `<h3>` name, price, details button, hidden description and Add to Cart button. The homepage Order Now button and navigation Menu link point to `#menu`. Consistent card structure, real keyboard-accessible buttons, logical headings, readable contrast and a labelled search input improve accessibility and maintainability.
 
 ### 3. CSS Design and User Interface Development
 
@@ -150,7 +157,22 @@ button.addEventListener("click", () => {
 | Search / category filter | Matching dishes appear | Verify separately |
 | Mobile width | Single-column layout | Pass (reported) |
 
-**Evidence to attach:** desktop and mobile menu, expanded description, hover state, search and category filtering.
+#### Screenshot Evidence
+
+![Figure 2: Menu overview with category tabs and search.](screenshots/menu.jpg)
+
+*Figure 2. Menu overview with category tabs and search.*
+
+![Figure 3: Expanded food descriptions and Add to Cart controls.](screenshots/menu-details.jpg)
+
+*Figure 3. Expanded food descriptions and Add to Cart controls.*
+
+![Figure 4: Search for “tom” displays the matching Tom Yum Soup card.](screenshots/menu-search.jpg)
+
+*Figure 4. Search for “tom” displays the matching Tom Yum Soup card.*
+
+**Evidence limitation:** Mobile layout and separate category-filter results were not supplied. Screenshots document visible interface states, not every functional test.
+
 
 The menu is easy to scan and interactions are simple. Its main limitation is that menu data is written directly in HTML. A future improvement is to move menu data into a JavaScript array or JSON file. Category tabs and cart persistence, proposed in the original draft, are already implemented in the integrated project.
 
@@ -221,7 +243,22 @@ The original report records the following manual browser tests:
 
 **Reported result:** 18/18 passed (100%).
 
-**Evidence to attach:** cart controls, free delivery, checkout form, account autofill, order confirmation, previous orders and mobile layout.
+#### Screenshot Evidence
+
+![Figure 5: Cart with two Tom Yum Soups and one Green Curry; subtotal ₩41,000 and free delivery.](screenshots/cart.jpg)
+
+*Figure 5. Cart with two Tom Yum Soups and one Green Curry; subtotal ₩41,000 and free delivery.*
+
+![Figure 6: Checkout with account autofill, previous orders and Order Again controls.](screenshots/checkout-history.jpg)
+
+*Figure 6. Checkout with account autofill, previous orders and Order Again controls.*
+
+![Figure 7: Successful demo order confirmation with links to Home and Previous Orders.](screenshots/order-confirmation.jpg)
+
+*Figure 7. Successful demo order confirmation with links to Home and Previous Orders.*
+
+**Evidence limitation:** Below-threshold cart, validation error, reorder result and mobile screenshots were not supplied. Screenshots document visible interface states, not every functional test.
+
 
 Automatic calculations reduce manual errors, the progress bar makes delivery costs transparent, account autofill reduces repetitive entry, and reorder improves convenience. Duplicate items, persistence and team integration were addressed through consistent item IDs, storage keys and dynamic rendering.
 
@@ -256,7 +293,7 @@ The contact form uses required-field validation and displays a success message a
 The original Member 4 report describes the features but does not provide individual test results. The following checks should be recorded by the member:
 
 | Test | Expected result | Result |
-|—|—|—|
+|---|---|---|
 | Register valid account | Dashboard opens | To verify |
 | Short or mismatched password | Registration rejected | To verify |
 | Duplicate email | Registration rejected | To verify |
@@ -266,6 +303,25 @@ The original Member 4 report describes the features but does not provide individ
 | Submit valid contact form | Success message appears | To verify |
 | Mobile layout | Forms remain usable | To verify |
 
-**Evidence to attach:** registration, validation error, dashboard, contact success and mobile layout.
+#### Screenshot Evidence
+
+![Figure 8: Login form with email and password fields.](screenshots/login.jpg)
+
+*Figure 8. Login form with email and password fields.*
+
+![Figure 9: Registration form with password confirmation.](screenshots/register.jpg)
+
+*Figure 9. Registration form with password confirmation.*
+
+![Figure 10: Account dashboard with saved delivery information.](screenshots/account.jpg)
+
+*Figure 10. Account dashboard with saved delivery information.*
+
+![Figure 11: Contact information and message form.](screenshots/contact.jpg)
+
+*Figure 11. Contact information and message form.*
+
+**Evidence limitation:** Validation errors, contact submission success and mobile screenshots were not supplied. Screenshots document visible interface states, not every functional test.
+
 
 **Evaluation and future improvements (editorial suggestions for member review):** The account and contact sections provide a convenient demonstration of form interaction. Browser-only authentication and simulated contact submission limit real-world use. A backend, secure password storage and actual message delivery would improve the system. Personal reflection should be completed by Member 4.
