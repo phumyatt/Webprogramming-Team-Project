@@ -5,7 +5,7 @@
 | Member | Name | Student ID | Responsibility |
 |---|---|---|---|
 | 1 | 민 엉엉 소이 | 23101034 | Homepage and navigation |
-| 2 | 아리운바타르 아리운볼 | — | Menu |
+| 2 | 아리운바타르 아리운볼 | 24101024 | Menu |
 | 3 | 표먓되 | 23101222 | Cart and Order |
 | 4 | 까웅수산 | 25101154 | Account and Contact |
 
